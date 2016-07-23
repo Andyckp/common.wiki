@@ -1,0 +1,4 @@
+Daily note
+
+    Fd
+    klfjasd;
